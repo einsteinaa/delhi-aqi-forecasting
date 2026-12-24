@@ -25,7 +25,7 @@ This project compares three machine learning approaches for forecasting **next-d
 - **Period:** 1 January 2021 to 31 December 2024 (1,461 days per station)
 - **Variables:** PM2.5, PM10, NO2, SO2, CO, Ozone and daily AQI
 
-The data files are not included in this repository. See [`data/README.md`](data/README.md) for how to download them.
+The data files are included in the [`data/`](data/) folder: `FINAL_ITO_DATA.xlsx` (ITO station), `Cleaned_NSUT.xlsx` (NSUT station) and `AQI_Forecasting_Dataset.xlsx` (the 30-day lagged forecasting dataset built by the notebook). The original data come from the Kaggle dataset linked above.
 
 ## Method
 
