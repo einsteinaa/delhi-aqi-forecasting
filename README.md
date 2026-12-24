@@ -98,8 +98,7 @@ The data files are included in the [`data/`](data/) folder: `FINAL_ITO_DATA.xlsx
    ```bash
    pip install -r requirements.txt
    ```
-2. Download the two station files from Kaggle (see `data/README.md`).
-3. Copy them into the `notebooks/` folder next to the notebook, then run it:
+2. Copy `FINAL_ITO_DATA.xlsx` and `Cleaned_NSUT.xlsx` from `data/` into the `notebooks/` folder, then run the notebook:
    ```bash
    jupyter notebook notebooks/Thesis_code.ipynb
    ```
