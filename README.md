@@ -68,7 +68,6 @@ The data files are included in the [`data/`](data/) folder: `FINAL_ITO_DATA.xlsx
 ![Pollutant importance by model](figures/fig_shap_by_pollutant.png)
 
 ## Repository structure
-
 ```
 ├── README.md
 ├── requirements.txt
@@ -76,7 +75,9 @@ The data files are included in the [`data/`](data/) folder: `FINAL_ITO_DATA.xlsx
 ├── notebooks/
 │   └── Thesis_code.ipynb         # full pipeline: data prep, models, evaluation, SHAP
 ├── data/
-│   └── README.md                 # how to download the Kaggle files
+│   ├── FINAL_ITO_DATA.xlsx
+│   ├── Cleaned_NSUT.xlsx
+│   └── AQI_Forecasting_Dataset.xlsx
 ├── results/
 │   ├── table_final_results.csv   # overall and per-station metrics
 │   ├── table_by_season.csv       # monsoon vs post-monsoon/winter
