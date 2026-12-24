@@ -1,0 +1,7 @@
+Model A,Model B,DM stat,p-value,Lower error,Significant (p<0.05)
+LSTM,Random Forest,-1.05,0.2937,LSTM,False
+LSTM,XGBoost,-0.51,0.614,LSTM,False
+Random Forest,XGBoost,1.79,0.0754,XGBoost,False
+LSTM,Persistence,-3.13,0.002,LSTM,True
+Random Forest,Persistence,-1.98,0.0491,Random Forest,True
+XGBoost,Persistence,-2.46,0.015,XGBoost,True

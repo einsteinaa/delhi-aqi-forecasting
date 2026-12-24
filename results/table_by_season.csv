@@ -1,0 +1,9 @@
+Season,Model,n,RMSE,MAE,R2
+Monsoon (Jul–Sep),Persistence,184,30.87 ± 0.00,21.31 ± 0.00,0.140 ± 0.000
+Monsoon (Jul–Sep),Random Forest,184,25.71 ± 0.11,21.02 ± 0.09,0.403 ± 0.005
+Monsoon (Jul–Sep),XGBoost,184,24.53 ± 0.40,19.47 ± 0.34,0.456 ± 0.018
+Monsoon (Jul–Sep),LSTM,184,26.39 ± 1.21,19.94 ± 1.03,0.370 ± 0.058
+Post-monsoon/Winter (Oct–Dec),Persistence,184,52.71 ± 0.00,40.44 ± 0.00,0.693 ± 0.000
+Post-monsoon/Winter (Oct–Dec),Random Forest,184,47.42 ± 0.12,35.55 ± 0.14,0.751 ± 0.001
+Post-monsoon/Winter (Oct–Dec),XGBoost,184,46.72 ± 0.44,35.56 ± 0.40,0.759 ± 0.005
+Post-monsoon/Winter (Oct–Dec),LSTM,184,46.04 ± 1.07,36.25 ± 0.79,0.765 ± 0.011
